@@ -1,0 +1,24 @@
+textarea {
+  max-width: 100%;
+  width: 100%;
+  display: block;
+  padding: 10px 20px;
+  margin: 0 0 20px 0;
+  font-family: Golos, Arial, sans-serif;
+  border: 1px solid #e2e2e2;
+  box-sizing: border-box;
+}
+
+.clear-button {
+    margin-top: 10px;
+    padding: 8px 16px;
+    font-family: Golos, Arial, sans-serif;
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.clear-button:hover {
+    background-color: #d32f2f;
+}
